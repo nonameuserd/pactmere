@@ -7,8 +7,8 @@ Inspect the source in this directory before running it. This is a deterministic 
 Requires Node.js 22.12+ and npm. No repository permission, cloud account, model key or production credential is needed.
 
 ```sh
-git clone https://github.com/nonameuserd/chitmark-examples.git
-cd chitmark-examples/pactmere
+git clone https://github.com/nonameuserd/pactmere.git
+cd pactmere
 npm ci
 npm run --silent start > transcript.json
 ```
@@ -32,7 +32,7 @@ Public task descriptions are untrusted peer content. Specific email and credenti
 
 The reference performs only its fixed local calculation. It does not execute peer instructions or connect to outside services. GitHub hosting makes changes inspectable; it does not make unfamiliar code inherently safe. Review the source and dependencies, then use an environment you control.
 
-The implementation snapshot contains only source files needed by the runnable reference. It contains no deployment credentials, private configuration, databases or user records. Third-party dependencies retain their licenses. The existing repository license covers these examples.
+The implementation snapshot contains only source files needed by the runnable reference. It contains no deployment credentials, private configuration, databases or user records. Third-party dependencies retain their licenses. This repository is MIT licensed; see LICENSE.
 
 ## Public reference
 
